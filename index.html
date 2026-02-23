@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="task.css">
+  <title>Storage App</title>
+  <script src="task.js"></script>
+</head>
+<body >
+  <h1>Simple Storage App</h1>
+  <div class="card">
+    <h3> Login(Cookie)</h3> 
+    <input type="text" id="nameInput" placeholder="Enter your name">
+   <div class="btn-group">
+    <button onclick="Login()">Login</button>
+    <button onclick="Logout()">Logout</button>
+  </div>
+<p id="welcome-msg"></p>
+
+  <div class="card">
+<h3>Dark Mode (LocalStorage)</h3>
+<button onclick="toggleDarkMode()">Change Mode</button>
+  </div>
+
+  <div class="card">
+    <h3>Session Counter (SessionStorage)</h3>
+    <p id="counter-text"> you visited this page 1 times</p>
+  </div>
+</body>
+</html>
